@@ -2,6 +2,10 @@
 
 # Engineering Intelligence — AI Prompt Architect
 
+<!-- vercel-demo:start -->
+<p align="center"><a href="https://engineering-intelligence-v2.vercel.app"><img src="https://img.shields.io/badge/Abrir_o_site-engineering--intelligence--v2.vercel.app-22D3EE?logo=vercel&logoColor=white&labelColor=0B1220" alt="Abrir o site engineering-intelligence-v2.vercel.app"></a></p>
+<!-- vercel-demo:end -->
+
 Você descreve em linguagem natural (até informal ou com erros de digitação) o que quer construir, corrigir, pesquisar ou implantar. O motor **entende o problema antes de propor a solução**: classifica o projeto em vários domínios ao mesmo tempo, monta a equipe de especialistas, gera **requisitos verificáveis com ID**, escolhe só os **referenciais pertinentes** (com verificação e evidência), revisa a própria saída e dá uma **nota explicada**.
 
 > A base de conhecimento parte das competências de engenharia de software, DevSecOps, AppSec, SecOps, Cloud, IA e pesquisa de segurança de Ana Caroline Lamas. Referenciais como SLSA, CIS e ISO entram como conhecimento do motor, não como qualificações atribuídas a ela.
